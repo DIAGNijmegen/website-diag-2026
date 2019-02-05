@@ -4125,19 +4125,23 @@ Loading speed of the images, zooming latency and focus quality were scored. Leav
 }
 
 @Article{Band18,
-  author    = {Peter Bandi and Oscar Geessink and Quirine Manson and Marcory van Dijk and Maschenka Balkenhol and Meyke Hermsen and Babak Ehteshami Bejnordi and Byungjae Lee and Kyunghyun Paeng and Aoxiao Zhong and Quanzheng Li and Farhad Ghazvinian Zanjani and Svitlana Zinger and Keisuke Fukuta and Daisuke Komura and Vlado Ovtcharov and Shenghua Cheng and Shaoqun Zeng and Jeppe Thagaard and Anders B. Dahl and Huangjing Lin and Hao Chen and Ludwig Jacobsson and Martin Hedlund and Melih Cetin and Eren Halici and Hunter Jackson and Richard Chen and Fabian Both and Jorg Franke and Heidi Kusters-Vandevelde and Willem Vreuls and Peter Bult and Bram van Ginneken and Jeroen van der Laak and Geert Litjens},
+  author    = {Péter Bándi and Oscar Geessink and Quirine Manson and Marcory van Dijk and Maschenka Balkenhol and Meyke Hermsen and Babak Ehteshami Bejnordi and Byungjae Lee and Kyunghyun Paeng and Aoxiao Zhong and Quanzheng Li and Farhad Ghazvinian Zanjani and Svitlana Zinger and Keisuke Fukuta and Daisuke Komura and Vlado Ovtcharov and Shenghua Cheng and Shaoqun Zeng and Jeppe Thagaard and Anders B. Dahl and Huangjing Lin and Hao Chen and Ludwig Jacobsson and Martin Hedlund and Melih Cetin and Eren Halici and Hunter Jackson and Richard Chen and Fabian Both and Jorg Franke and Heidi Kusters-Vandevelde and Willem Vreuls and Peter Bult and Bram van Ginneken and Jeroen van der Laak and Geert Litjens},
   title     = {From detection of individual metastases to classification of lymph node status at the patient level: the {CAMELYON}17 challenge},
   journal   = TMI,
   year      = {2018},
+  volume    = {38},
+  issue     = {2},
+  pages     = {550--560},
+  issn      = {0278-0062},
   doi       = {10.1109/tmi.2018.2867350},
   abstract  = {Automated detection of cancer metastases in lymph nodes has the potential to improve assessment of prognosis for patients. To enable fair comparison between the algorithms for this purpose, we set up the CAMELYON17 challenge in conjunction with the IEEE International Symposium on Biomedical Imaging 2017 conference in Melbourne. Over 300 participants registered on the challenge website, of which 23 teams submitted a total of 37 algorithms before the initial deadline. Participants were provided with 899 whole-slide images for developing their algorithms.The developed algorithms were evaluated based on the test set encompassing 100 patients and 500 whole-slide images. The evaluation metric used was a quadratic weighted Cohen’s kappa. We discuss the algorithmic details of the ten best preconference and two post-conference submissions. All these participants used convolutional neural networks in combination with pre- and postprocessing steps. Algorithms differed mostly in neural network architecture, training strategy and pre- and postprocessing methodology. Overall, the kappa metric ranged from 0.89 to -0.13 across all submissions. The best results were obtained with pre-trained architectures such as ResNet. Confusion matrix analysis revealed that all participants struggled with reliably identifying isolated tumor cells, the smallest type of metastasis, with detection rates below 40%. Qualitative inspection of the results of the top participants showed categories of false positives, such as nerves or contamination, which could be targets for further optimization. Last, we show that simple combinations of the top algorithms result in higher kappa metric values than any algorithm individually, with 0.93 for the best combination. },
   file      = {:pdf/Band18.pdf:PDF},
-  optnote   = {DIAG, INPRESS},
+  optnote   = {DIAG,RADIOLOGY},
   publisher = {Institute of Electrical and Electronics Engineers ({IEEE})},
 }
 
 @InProceedings{Band17,
-  author    = {Peter Bandi and Rob {van de Loo} and Milad Intezar and Daan Geijs and Francesco Ciompi and Bram {van Ginneken} and Jeroen {van der Laak} and Geert Litjens},
+  author    = {Péter Bándi and Rob {van de Loo} and Milad Intezar and Daan Geijs and Francesco Ciompi and Bram {van Ginneken} and Jeroen {van der Laak} and Geert Litjens},
   title     = {Comparison of Different Methods for Tissue Segmentation In Histopathological Whole-Slide Images},
   booktitle = ISBI,
   year      = {2017},
@@ -4145,7 +4149,7 @@ Loading speed of the images, zooming latency and focus quality were scored. Leav
   doi       = {10.1109/ISBI.2017.7950590},
   url       = {https://arxiv.org/abs/1703.05990},
   abstract  = {Tissue segmentation is an important pre-requisite for efficient and accurate diagnostics in digital pathology. However, it is well known that whole-slide scanners can fail in detecting all tissue regions, for example due to the tissue type, or due to weak staining because their tissue detection algorithms are not robust enough. In this paper, we introduce two different convolutional neural network architectures for whole slide image segmentation to accurately identify the tissue sections. We also compare the algorithms to a published traditional method. We collected 54 whole slide images with differing stains and tissue types from three laboratories to validate our algorithms. We show that while the two methods do not differ significantly they outperform their traditional counterpart (Jaccard index of 0.937 and 0.929 vs. 0.870, p < 0.01).},
-  file      = {:pdf\\Bandi17.pdf:PDF},
+  file      = {:pdf/Bandi17.pdf:PDF},
   optnote   = {PATHOLOGY, DIAG},
 }
 
@@ -11501,8 +11505,7 @@ The proposed digital phantom can model the breast tissue perfusion during 4D bre
   booktitle = MI,
   year      = {2019},
   series    = {SPIE},
-  file      = {:pdf/Cab18.pdf:PDF},
-  optnote   = {DIAG, INPRESS},
+  optnote   = {AXTI, DIAG, INPRESS},
 }
 
 @Article{Cair03,
@@ -23904,12 +23907,14 @@ three deep-learning-based networks trained on data from a single site and on var
   author    = {van Ginneken, Bram},
   title     = {Deep Learning for Triage of Chest Radiographs: Should Every Institution Train Its Own System?},
   journal   = {Radiology},
-  year      = {2018},
+  year      = {2019},
+  volume    = {290},
   month     = nov,
+  pages     = {545-546},
   issn      = {1527-1315},
   doi       = {10.1148/radiol.2018182318},
   file      = {:pdf/Ginn18.pdf:PDF},
-  optnote   = {RADIOLOGY,DIAG,INPRESS},
+  optnote   = {RADIOLOGY,DIAG},
   owner     = {NLM},
   pmid      = {30422089},
   timestamp = {2018.11.18},
@@ -43579,11 +43584,12 @@ CONCLUSION: The 2D-U-Net method provides fast brain extractions in {MR-SWI}.},
   author    = {Kraamwinkel, N.},
   title     = {Automatic Liver Lesion Segmentation in Abdominal {CT} Scans: Exploring Cascaded 2D and 2.5D U-Net Approaches},
   year      = {2017},
+  url       = {http://www.scriptiesonline.uba.uva.nl/en/scriptie/639430},
   abstract  = {Automatic segmentation of liver lesions could be an important advancement for patients and radiologists to further improve early diagnosis and treatment. To stimulate the development of such an automation, researchers are currently exploring deep learning approaches. In this paper we developed and experimented with two cascaded fully convolutionalneural network (FCN) approaches that work in 2D and 2.5D. The first U-Net focused on providing a liver prediction mask which was subsequent utilized as additional input for the second U-Nets. In these U-Nets, one received the liver prediction mask as an additional input channel, and the other utilized the same mask to discard the non-liver background. The networks were trained and tested on the Liver Tumor Segmentation Challenge (LiTS) dataset, consisting of 201 contrast-enhanced abdominal CT studies. Results of the rst FCN yielded 95% Dice score for the liver segmentation on the validation set. The U-Net with 3 slice input and masked-out non-liver background was the best performing network, and obtained 0.563 Dice score on the LiTS test set. Overall, both cascaded FCN approaches were found very promising performance-wise in comparison to a single slice input without information from the liver prediction mask. Further improvements can be made by addressing the qualitatively derived egmentation challenges as well as improving the networks by exploring the implementation of ResNet connections and additional post-processing steps.},
   file      = {Kraa17.pdf:pdf/Kraa17.pdf:PDF},
   optnote   = {DIAG, RADIOLOGY},
   owner     = {colin},
-  school    = {Universiteit van Amsterdam / Radboud UMC},
+  school    = {Universiteit van Amsterdam},
   timestamp = {2017.08.23},
 }
 
@@ -47647,7 +47653,7 @@ Conclusions : The proposed automatic method performed accurately for both health
 }
 
 @Article{Litj18,
-  author       = {Litjens, G. and Bandi, P. and Ehteshami Bejnordi, B. and Geessink, O. and Balkenhol, M. and Bult, P. and Halilovic, A. and Hermsen, M. and van de Loo, R. and Vogels, R. and Manson, Q.F. and Stathonikos, N. and Baidoshvili, A. and van Diest, P. and Wauters, C. and van Dijk, M. and van der Laak, J.},
+  author       = {Litjens, G. and Bándi, P. and Ehteshami Bejnordi, B. and Geessink, O. and Balkenhol, M. and Bult, P. and Halilovic, A. and Hermsen, M. and van de Loo, R. and Vogels, R. and Manson, Q.F. and Stathonikos, N. and Baidoshvili, A. and van Diest, P. and Wauters, C. and van Dijk, M. and van der Laak, J.},
   title        = {1399 {H}\&{E}-stained sentinel lymph node sections of breast cancer patients: the {CAMELYON} dataset},
   journal      = {GigaScience},
   journaltitle = {GigaScience},
@@ -77347,10 +77353,13 @@ MRI." Physics Med. & Biol. 55.6 ﴾2010﴿: 1719},
   title     = {Predicting Malignancy Risk of Screen Detected Lung Nodules – Mean Diameter or Volume},
   journal   = JTO,
   year      = {2019},
+  volume    = {14},
+  issue     = {2},
+  pages     = {203-211},
   doi       = {10.1016/j.jtho.2018.10.006},
   abstract  = {Purpose: In lung cancer screening practice using low-dose computed tomography (LDCT), diameter or volumetric measurement have been used in the management of screen detected lung nodules. The aim of this study is to compare the performance of nodule malignancy risk prediction tools using diameter or volume and between computer-aided detection (CAD) and radiologist measurements. Methods: Multivariable logistic regression models were prepared using data from two multi-center lung cancer screening trials. For model development and validation, baseline LDCT scans from the PanCan Study and a subset of National Lung Screening Trial (NLST) scans with lung nodule ≥3 mm in mean diameter were analysed using the CIRRUS Lung Screening Workstation (Radboud University Medical Center, Nijmegen, the Netherlands). In the NLST sample, nodules with cancer had been matched on size to nodules without cancer. Results: Both CAD-based mean diameter and volume models showed excellent discrimination and calibration, with similar areas under the receiver-operating-characteristic curves of 0.947. The two CAD models had similar predictive performance to the radiologist-based model. In NLST validation data, the CAD Mean Diameter and Volume models also demonstrated excellent discrimination: AUC’s 0.810 and 0.821, respectively. These performance statistics are similar to the PanCan Malignancy Probability Model in these data using radiologist measured maximum diameter. Conclusion: Either CAD-based nodule diameter or volume can be used to assist in predicting nodule malignancy risk.},
   file      = {Tamm18.pdf:pdf\\Tamm18.pdf:PDF},
-  optnote   = {DIAG, RADIOLOGY, INPRESS},
+  optnote   = {DIAG, RADIOLOGY},
   owner     = {colin},
   pmid      = {30368011},
   timestamp = {2018.10.29},
@@ -81847,6 +81856,15 @@ feasible.},
   pii            = {eci603},
   pmid           = {10651836},
   timestamp      = {2015.02.25},
+}
+
+@Article{Bili19,
+  author   = {Patrick Bilic and Patrick Ferdinand Christ and Eugene Vorontsov and Grzegorz Chlebus and Hao Chen and Qi Dou and Chi-Wing Fu and Xiao Han and Pheng-Ann Heng and Jürgen Hesser and Samuel Kadoury and Tomasz Konopczynski and Miao Le and Chunming Li and Xiaomeng Li and Jana Lipkovà and John Lowengrub and Hans Meine and Jan Hendrik Moltz and Chris Pal and Marie Piraud and Xiaojuan Qi and Jin Qi and Markus Rempfler and Karsten Roth and Andrea Schenk and Anjany Sekuboyina and Eugene Vorontsov and Ping Zhou and Christian Hülsemeyer and Marcel Beetz and Florian Ettlinger and Felix Gruen and Georgios Kaissis and Fabian Lohöfer and Rickmer Braren and Julian Holch and Felix Hofmann and Wieland Sommer and Volker Heinemann and Colin Jacobs and Gabriel Efrain Humpire Mamani and Bram van Ginneken and Gabriel Chartrand and An Tang and Michal Drozdzal and Avi Ben-Cohen and Eyal Klang and Marianne M. Amitai and Eli Konen and Hayit Greenspan and Johan Moreau and Alexandre Hostettler and Luc Soler and Refael Vivanti and Adi Szeskin and Naama Lev-Cohain and Jacob Sosna and Leo Joskowicz and Bjoern H. Menze},
+  title    = {The Liver Tumor Segmentation Benchmark (LiTS)},
+  journal  = {arXiv:1901.04056},
+  year     = {2019},
+  abstract = {In this work, we report the set-up and results of the Liver Tumor Segmentation Benchmark (LITS) organized in conjunction with the IEEE International Symposium on Biomedical Imaging (ISBI) 2016 and International Conference On Medical Image Computing Computer Assisted Intervention (MICCAI) 2017. Twenty four valid state-of-the-art liver and liver tumor segmentation algorithms were applied to a set of 131 computed tomography (CT) volumes with different types of tumor contrast levels (hyper-/hypo-intense), abnormalities in tissues (metastasectomie) size and varying amount of lesions. The submitted algorithms have been tested on 70 undisclosed volumes. The dataset is created in collaboration with seven hospitals and research institutions and manually reviewed by independent three radiologists. We found that not a single algorithm performed best for liver and tumors. The best liver segmentation algorithm achieved a Dice score of 0.96(MICCAI) whereas for tumor segmentation the best algorithm evaluated at 0.67(ISBI) and 0.70(MICCAI). The LITS image data and manual annotations continue to be publicly available through an online evaluation system as an ongoing benchmarking resource.},
+  optnote  = {DIAG, RADIOLOGY},
 }
 
 @Article{van15j,
@@ -92983,18 +93001,55 @@ Dedicated CAD-software for ABUS has the potential to improve the cancer detectio
 }
 
 @Article{Bult19,
-  author   = {Bulten, Wouter and Bándi, Péter and Hoven, Jeffrey and Loo, Rob van de and Lotz, Johannes and Weiss, Nick and Laak, Jeroen van der and Ginneken, Bram van and Hulsbergen-van de Kaa, Christina and Litjens, Geert},
+  author   = {Wouter Bulten and Péter Bándi and Jeffrey Hoven and Rob {van de Loo} and Johannes Lotz and Nick Weiss and Jeroen {van der Laak} and Bram {van Ginneken} and Christina {Hulsbergen-van de Kaa} and Geert Litjens},
   title    = {Epithelium segmentation using deep learning in H\&E-stained prostate specimens with immunohistochemistry as reference standard},
   journal  = NATSCIREP,
   year     = {2019},
   date     = {2019-01-29},
   volume   = {9},
-  issue    = {1},
   number   = {864},
+  issue    = {1},
   doi      = {10.1038/s41598-018-37257-4},
-  file     = {:pdf/Bult19.pdf:PDF},
   abstract = {Given the importance of gland morphology in grading prostate cancer (PCa), automatically differentiating between epithelium and other tissues is an important prerequisite for the development of automated methods for detecting PCa. We propose a new deep learning method to segment epithelial tissue in digitised hematoxylin and eosin (H\&E) stained prostatectomy slides using immunohistochemistry (IHC) as reference standard. We used IHC to create a precise and objective ground truth compared to manual outlining on H&E slides, especially in areas with high-grade PCa. 102 tissue sections were stained with H&E and subsequently restained with P63 and CK8/18 IHC markers to highlight epithelial structures. Afterwards each pair was co-registered. First, we trained a U-Net to segment epithelial structures in IHC using a subset of the IHC slides that were preprocessed with color deconvolution. Second, this network was applied to the remaining slides to create the reference standard used to train a second U-Net on H\&E. Our system accurately segmented both intact glands and individual tumour epithelial cells. The generalisation capacity of our system is shown using an independent external dataset from a different centre. We envision this segmentation as the first part of a fully automated prostate cancer grading pipeline.},
+  file     = {:pdf/Bult19.pdf:PDF},
   optnote  = {DIAG},
+}
+
+@PhdThesis{Phil19,
+  author      = {Rick Philipsen},
+  title       = {Automated chest radiography reading. Improvements, validation, and cost-effectiveness analysis.},
+  institution = {Radbouduniversity, Nijmegen, The Netherlands},
+  year        = {2019},
+  abstract    = {Tuberculosis (TB) is one of the top 10 leading causes of death worldwide, now ranking above HIV/AIDS. Despite the fact that with timely diagnosis and correct treatment most people who develop TB can be cured, a staggering 1.7 million were estimated to have died from the disease in 2016, and a total of 10.7 million people fell ill. The World Health Organization’s “End TB strategy” was initiated in 2016 to end the global TB epidemic with targets of 80% TB incidence decrease and 90% decrease in TB deaths by 2030. In order to reach these targets, early detection needs to be improved and new screening tools and diagnostic algorithms are needed. One of the tools for the detection of TB that has gained momentum in resource constrained countries in recent years is digital chest radiography. After the initial investment in the equipment, radiography is fast and cheap, it has high sensitivity and it can have a large throughput. However, as a direct consequence of the increased usage of chest X-ray, the lack of well trained personnel to read chest radiographs (CXRs) has become even more apparent. In this thesis, we have focused on improving various aspects of the computer-aided detection for TB (CAD4TB) software, and we have validated and analyzed the effectiveness of the software in various settings.},
+  co-promotor = { C. S\'anchez Gutierrez},
+  copromotor  = { C. S\ánchez Guttierez},
+  file        = {:pdf/Phil19.pdf:PDF;:png/publications/Phil19.png:PNG image},
+  optmonth    = {February 26},
+  optnote     = {RADIOLOGY, DIAG},
+  promotor    = {B. van Ginneken},
+}
+
+@InProceedings{Nikol18,
+  author    = {Nikolaev, A. and Hansen H.H.G. and Tagliabue, E. and Maris, B. and Groenhuis, V. and Caballo, M. and Sechopolous, I. and de Korte, C.},
+  title     = {Ultrasound-guided breast biopsy of ultrasound occult lesions using multimodality image co-registration},
+  booktitle = MI,
+  year      = {2019},
+  series    = {SPIE},
+  optnote   = {AXTI, INPRESS},
+}
+
+@MastersThesis{Oude19,
+  author    = {Tycho van der Ouderaa},
+  title     = {Reversible Networks for Memory-efficient Image-to-Image Translation in 3D Medical Imaging},
+  year      = {2019},
+  abstract  = {The Pix2pix and CycleGAN losses have vastly improved the qualitative and quantitative visual quality of results in image-to-image translation tasks. We extend this framework by exploring approximately invertible architectures which are well suited to these losses. These architectures are approximately invertible by design and thus partially satisfy cycle-consistency before training even begins. Furthermore, since invertible architectures have constant memory complexity in depth, these models can be built arbitrarily deep. We are able to demonstrate superior quantitative output on the Cityscapes and Maps datasets. 
+
+Additionally, we show that the model allows us to perform several memory-intensive medical imaging tasks, including a super-resolution problem on 3D MRI brain volumes. We also demonstrate that our model can perform a 3D domain-adaptation and 3D super-resolution task on chest CT volumes. By doing this, we provide a proof-of-principle for using reversible networks to create a model capable of pre-processing 3D CT scans to high resolution with a standardized appearance.},
+  file      = {Oude19.pdf:pdf/Oude19.pdf:PDF},
+  optnote   = {DIAG},
+  owner     = {bram},
+  school    = {University of Amsterdam},
+  timestamp = {2019.02.03},
 }
 
 @Comment{jabref-meta: databaseType:biblatex;}
