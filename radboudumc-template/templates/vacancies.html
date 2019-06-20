@@ -12,7 +12,7 @@
     <h2>Open vacancies</h2>
     <div class="row">
         {% set vacancies_show_closed = 'false' %}
-        {% set vacancies_show_student_project = 'false' %}
+        {% set show_vacancy_types = ['general'] %}
         {% include "blocks/vacancy-blocks.html" %}
     </div>
 
@@ -20,7 +20,7 @@
     <p>We welcome good master's and bachelor's students to perform academic research in our group. We offer various projects that can be tuned to match your thesis requirements. You can also browse through our research pages to read about the different research topics of our group.</p>
     <div class="row">
         {% set vacancies_show_closed = 'false' %}
-        {% set vacancies_show_student_project = 'true' %}
+        {% set show_vacancy_types = ['student'] %}
         {% include "blocks/vacancy-blocks.html" %}
     </div>
 
@@ -32,14 +32,14 @@
     <b>Vacancies</b>
     <div class="row">
         {% set vacancies_show_closed = 'true' %}
-        {% set vacancies_show_student_project = 'false' %}
+        {% set show_vacancy_types = ['general'] %}
         {% include "blocks/vacancy-blocks.html" %}
     </div>
 
     <b>Student projects</b>
     <div class="row">
         {% set vacancies_show_closed = 'true' %}
-        {% set vacancies_show_student_project = 'true' %}
+        {% set show_vacancy_types = ['student'] %}
         {% include "blocks/vacancy-blocks.html" %}
     </div>
 </div>
