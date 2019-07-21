@@ -266,6 +266,7 @@
 @String{CMR               = _Clinical_Microbiology_Reviews_}
 @String{COMJ              = _Computer_Journal_}
 @String{COMMACM           = _Communications_of_the_Association_for_Computing_Machinery_}
+@String{COMPAY            = _Computational_Pathology_and_Ophthalmic_Medical_Image_Analysis_}
 @String{Computing         = _Computing_}
 @String{CONCLITRI         = _Controlled_Clinical_Trials_}
 @String{CONMMI            = _Contrast_Media_and_Molecular_Imaging_}
@@ -326,6 +327,7 @@
 @String{EBJ               = _European_Biophysics_Journal_}
 @String{ECCV              = _European_Conference_on_Computer_Vision_}
 @String{Ecology           = _Ecology_}
+@String{ECP               = _European_Congres_of_Pathology_}
 @String{ECR               = _European_Congress_of_Radiology_}
 @String{EER               = _Experimental_Eye_Research_}
 @String{EHD               = _Early_Human_Development_}
@@ -8117,27 +8119,16 @@ Conclusion: The performance of intracranial vessel occlusion detection on CTA wa
 @Conference{Bokh19a,
   author    = {Bokhorst, John-Melle and Dawson, Heather and Blank, Annika and Zlobec, Inti and Lugli, Alessandro and Vieth, Michael and Kirsch, Richard and Urbanowicz, Maria and Brockmoeller, Scarlet and Flejou, Jean-Francois and Rijstenberg, Lucia and van der Laak, Jeroen and Ciompi, Francesco and Nagtegaal, Iris},
   title     = {Assessment of tumor buds in colorectal cancer. A large-scale international digital observer study.},
-  booktitle = {European Congress of Pathology (ECP) 31st Annual Meeting},
+  booktitle = ECP,
   year      = {2019},
   abstract  = {Tumor budding (TB) is a promising and cost-effective biomarker with strong prognostic value in colorectal cancer. We previously found moderate agreement between two pathologists scoring TB using the International Tumor Budding Consensus Conference (ITBCC) guidelines, while considerable discrepancy in identifying individual tumor buds was observed. To explore this issue further, we performed a large-scale international digital observer study on the assessment of individual tumor buds. We extracted 3000 tumor bud candidates by application of digital image analysis algorithms. For every candidate, an image patch (size 256x256um) was extracted from pan-cytokeratinstained whole-slide images of 36 patients with reported TB. Members of a tumor budding consortium were invited to categorize each individual object as (1) tumor bud, (2) poorly differentiated cluster, or (3) none of the previous, based on best practice and current definitions. Agreement was assessed with Cohen’s and Fleiss Kappa. Cohen’s and Fleiss Kappa showed a fair to moderate overall agreement between observers (range 0.24-0.65 and 0.37 respectively) when asked to score 3000 individual objects. Despite adequate agreement between observers in the assessment of TB on patient level, the agreement on individual tumor bud level using immunohistochemistry is only fair. To better understand the causes of this disagreement, more research is needed involving H&E stained images. A machine learning approach may prove especially useful for a more  robust assessment of individual tumor buds.},
   optnote   = {DIAG},
 }
 
-@InProceedings{Bokh19,
-  author    = {Bokhorst, John-Melle and Pinckaers, Hans and van Zwam, Peter and Nagtegaal, Iris and van der Laak, Jeroen and Ciompi, Francesco},
-  title     = {Learning from sparsely annotated data for semantic segmentation in histopathology images},
-  booktitle = MIDL,
-  year      = {2019},
-  date      = {2019-02-28},
-  abstract  = {We investigate the problem of building convolutional networks for semantic segmentation in histopathology images when weak supervision in the form of sparse manual annotations is provided in the training set. We propose to address this problem by modifying the loss function in order to balance the contribution of each pixel of the input data. We introduce and compare two approaches of loss balancing when sparse annotations are provided, namely (1) instance based balancing and (2) mini-batch based balancing. We also consider a scenario of full supervision in the form of dense annotations, and compare the performance of using either sparse or dense annotations with the proposed balancing schemes. Finally, we show that using a bulk of sparse annotations and a small fraction of dense annotations allows to achieve performance comparable to full supervision.},
-  file      = {Bokh19.pdf:pdf\\Bokh19.pdf:PDF},
-  optnote   = {RADIOLOGY, DIAG, INPRESS},
-}
-
 @InProceedings{Bokh18a,
   author    = {Bokhorst, John-Melle and Rijstenberg, Lucia and Goudkade, Danny and Nagtegaal, Iris and van der Laak, Jeroen and Ciompi, Francesco},
   title     = {Automatic Detection of Tumor Budding in Colorectal Carcinoma with Deep Learning},
-  booktitle = {Computational Pathology and Ophthalmic Medical Image Analysis},
+  booktitle = COMPAY,
   year      = {2018},
   date      = {2018-01-01},
   publisher = {Springer},
@@ -36098,6 +36089,7 @@ for the survival of the DIEP flap. Hence the location of these perforators shoul
   title    = {Google’s lung cancer AI: a promising tool that needs further validation},
   journal  = _Nature_Reviews_Clinical_Oncology_,
   year     = {2019},
+  date     = {2019-06-27},
   issn     = {1759-4782},
   doi      = {10.1038/s41571-019-0248-7},
   url      = {https://doi.org/10.1038/s41571-019-0248-7},
@@ -48867,15 +48859,6 @@ CONCLUSION: The 2D-U-Net method provides fast brain extractions in {MR-SWI}.},
   timestamp = {2014.11.17},
 }
 
-@Patent{Leem17a,
-  author      = {S.C. van de Leemput and B. van Ginneken and R. Manniesing},
-  title       = {Deriving {3D} {CT} and Perfusion Images from one {4D} {CT} Image with Deep Learning},
-  year        = {2017},
-  nationality = {European Patent},
-  owner       = {rashindra},
-  timestamp   = {2017.02.03},
-}
-
 @Conference{Leem17,
   author    = {Sil van de Leemput and Frederick J. A. Meijer and Mathias Prokop and Rashindra Manniesing},
   title     = {Cerebral white matter, gray matter and cerebrospinal fluid segmentation in CT using VCAST: a volumetric cluster annotation and segmentation tool},
@@ -55642,15 +55625,6 @@ Temporal dynamics of collateral flow in the circle of Willis can be depicted wit
   optnote   = {DIAG, Radiology},
   owner     = {Midas},
   timestamp = {2018.01.09},
-}
-
-@Patent{Meij17b,
-  author      = {M. Meijs and F.J.A. Meijer and R. Manniesing},
-  title       = {Extracting Flow Information From a Dynamic Angiography Dataset},
-  year        = {2017},
-  nationality = {European Patent},
-  owner       = {rashindra},
-  timestamp   = {2017.02.03},
 }
 
 @Article{Meij17a,
@@ -97889,6 +97863,20 @@ A software solution has been developed to assist researchers and specialists to 
   pubmodel     = {Print-Electronic},
   pubstatus    = {aheadofprint},
   revised      = {2017-02-03},
+}
+
+@InProceedings{Bokh19,
+  author    = {Bokhorst, John-Melle and Pinckaers, Hans and van Zwam, Peter and Nagetgaal, Iris and van der Laak, Jeroen and Ciompi, Francesco},
+  title     = {Learning from sparsely annotated data for semantic segmentation in histopathology images},
+  booktitle = MIDL,
+  year      = {2019},
+  volume    = {102},
+  pages     = {81-94},
+  url       = {http://proceedings.mlr.press/v102/bokhorst19a.html},
+  abstract  = {We investigate the problem of building convolutional networks for semantic segmentation in histopathology images when weak supervision in the form of sparse manual annotations is provided in the training set. We propose to address this problem by modifying the loss function in order to balance the contribution of each pixel of the input data. We introduce and compare two approaches of loss balancing when sparse annotations are provided, namely (1) instance based balancing and (2) mini-batch based balancing. We also consider a scenario of full supervision in the form of dense annotations, and compare the performance of using either sparse or dense annotations with the proposed balancing schemes. Finally, we show that using a bulk of sparse annotations and a
+small fraction of dense annotations allows to achieve performance comparable to full supervision.},
+  file      = {Bokh19.pdf:pdf\\Bokh19.pdf:PDF},
+  optnote   = {DIAG, RADIOLOGY},
 }
 
 @Comment{jabref-meta: databaseType:biblatex;}
