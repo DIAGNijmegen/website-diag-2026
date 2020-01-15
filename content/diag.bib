@@ -2478,6 +2478,17 @@ and underline the structured, broad and multifactorial approach to elderly patie
   publisher = {Wiley Online Library},
 }
 
+@InProceedings{Altu20,
+  author    = {Altun, Hidir Cem and Chlebus, Grzegorz and Jacobs, Colin and Meine, Hans and van Ginneken, Bram and Hahn, Horst K.},
+  title     = {Feasibility of End-To-End Trainable Two-Stage U-Net for Detection of Axillary Lymph Nodes in Contrast-Enhanced CT Based Scans on Sparse Annotations},
+  booktitle = MI,
+  year      = {2020},
+  series    = SPIE,
+  abstract  = {Manual reading of enlarged lymph nodes is time-consuming, error-prone and suffers from inter-observer variability. We propose a mostly generic computer-aided detection system, which can be trained in an end-to-end fashion from sparse annotations, to automatically detect axillary lymph nodes. Our pipeline is a two-stage approach, where both stages are performed using the same U-net architecture: volume of interest localization (axillary region) and then axillary lymph node detection within the VOI. Our dataset comprised 492 lymph nodes (median diameter 7 mm) from 76 patients, and our system achieved an 83% accuracy at 6.7 FP per scan on the test data.},
+  optnote   = {RADIOLOGY, DIAG, INPRESS},
+  owner     = {colin},
+}
+
 @Article{Amer13,
   author         = {van Amerongen, M. J. and Boogaarts, H. D. and de Vries, J. and Verbeek, A L M. and Meijer, F J A. and Prokop, M. and Bartels, R H M A.},
   title          = {{MRA} Versus DSA for Follow-Up of Coiled Intracranial Aneurysms: A Meta-Analysis},
@@ -5450,7 +5461,7 @@ Materials and methods: Medical-ethical committee approval of our hospital was ob
 Results: Overall, a brain perfusion deficit was scored present in 87–89% of the patients with an intracranial vessel occlusion, more frequently observed in the anterior than in the posterior circulation. Performance of intracranial vessel occlusion detection on CTA was significantly improved with the availability of CTP maps as compared to the first strategy (P = 0.023), due to improved detection of distal and posterior circulation vessel occlusions (P-values of 0.032 and 0.003 respectively). No added value of CTP was found for intracranial proximal vessel occlusion detection, with already high accuracy based on NCCT and CTA alone.
 
 Conclusion: The performance of intracranial vessel occlusion detection on CTA was improved with the availability of brain CT perfusion maps due to the improved detection of distal and posterior circulation vessel occlusions.},
-  file     = {Beck18.pdf:pdf\\Beck18.pdf:PDF},
+  file     = {pdf\\Beck19a.pdf:PDF},
   optnote  = {DIAG, RADIOLOGY},
   owner    = {rashindra},
   pmid     = {29625153},
@@ -11903,10 +11914,6 @@ series signals in motor and limbic areas as principal regressors. The results we
   title    = {Automated Gleason Grading of Prostate Biopsies using Deep Learning},
   journal  = {arXiv:1907.07980},
   year     = {2019},
-  date     = {2019-07-18},
-  eprint      = {arXiv:1907.07980},
-  eprintclass = {eess.IV},
-  eprinttype  = {arXiv},
   url      = {https://arxiv.org/abs/1907.07980},
   abstract = {The Gleason score is the most important prognostic marker for prostate cancer patients but suffers from significant inter-observer variability. We developed a fully automated deep learning system to grade prostate biopsies. The system was developed using 5834 biopsies from 1243 patients. A semi-automatic labeling technique was used to circumvent the need for full manual annotation by pathologists. The developed system achieved a high agreement with the reference standard. In a separate observer experiment, the deep learning system outperformed 10 out of 15 pathologists. The system has the potential to improve prostate cancer prognostics by acting as a first or second reader.},
   optnote  = {DIAG},
@@ -25508,7 +25515,8 @@ three deep-learning-based networks trained on data from a single site and on var
   volume    = {21},
   pages     = {15-20},
   optnote   = {DIAG, RADIOLOGY},
-  optnumber = {1},
+  doi       = {10.11409/mit.21.15},
+  file      = {pdf\\Ginn03.pdf:PDF},
   timestamp = {2011.04.20},
 }
 
@@ -34435,10 +34443,10 @@ Conclusion: Measures based on density maps, and in particular PDA, are promising
 @Article{Hu19,
   author   = {Hu, Shi and Worrall, Daniel and Knegt, Stefan and Veeling, Bas and Huisman, Henkjan and Welling, Max},
   title    = {Supervised uncertainty quantification for segmentation with multiple annotations},
-  journal  = {arXiv preprint arXiv:1907.01949},
+  journal  = {arXiv:1907.01949},
   year     = {2019},
   abstract = {The accurate estimation of predictive uncertainty carries importance in medical scenarios such as lung node segmentation. Unfortunately, most existing works on predictive uncertainty do not return calibrated uncertainty estimates, which could be used in practice. In this work we exploit multi-grader annotation variability as a source of 'groundtruth' aleatoric uncertainty, which can be treated as a target in a supervised learning problem. We combine this groundtruth uncertainty with a Probabilistic U-Net and test on the LIDC-IDRI lung nodule CT dataset and MICCAI2012 prostate MRI dataset. We find that we are able to improve predictive uncertainty estimates. We also find that we can improve sample accuracy and sample diversity.},
-  optnote  = {DIAG},
+  optnote  = {RADIOLOGY, DIAG},
 }
 
 @Article{Hu17,
@@ -36460,6 +36468,28 @@ for the survival of the DIEP flap. Hence the location of these perforators shoul
   optnote  = {DIAG, RADIOLOGY},
   owner    = {colin},
   pmid     = {31249401},
+}
+
+@Conference{Jaco19a,
+  author    = {Jacobs, Colin and Scholten, Ernst and Schreuder, Anton and Prokop, Mathias and van Ginneken, Bram},
+  title     = {An observer study comparing radiologists with the prize-winning lung cancer detection algorithms from the 2017 Kaggle Data Science Bowl},
+  booktitle = RSNA,
+  year      = {2019},
+  abstract  = {PURPOSE: The 2017 Kaggle Data Science Bowl challenge awarded 1 million dollars in prize money to develop computer algorithms for predicting, on the basis of a single low-dose screening CT scan, which individuals will be diagnosed with lung cancer within one year of the scan. Participating teams received a training set of around 1500 low-dose CT scans to develop and train their algorithms and final performance was measured on a test set of 500 scans, containing 151 lung cancer cases. Over 2000 teams submitted results. The best 10 algorithms all used deep learning and are freely available as open source code. To gain insight into how the performance of these algorithms compares to radiologists, we conducted an observer study including 11 readers who read 150 cases from the test set. METHOD AND MATERIALS: We randomly extracted 100 benign cases and 50 lung cancer cases from the test set of the challenge. Each algorithm scored each test case with a score between 0 (low) and 1 (high) for harboring a malignancy. We developed a web-accessible workstation in which human experts could review chest CT scans. The web workstation included the common tools found in a professional medical viewing workstation. We invited 11 readers, a mix of radiologists and radiology residents, to read these 150 CT cases and assign a score between 0 (low) and 100 (high) whether the patient will develop a lung cancer within one year of the presented scan. ROC analysis was used to compare the performance of the human readers with the algorithms. The primary outcome was area under the ROC curve. 95% confidence intervals were computed by 1000 bootstrap iterations and are reported between brackets. RESULTS: The mean area under the ROC curve for the human readers was 0.90 [0.85-0.94]. The mean area under the ROC curve for the algorithms was 0.86 [0.81-0.91]. The mean human reading time per case varied between 96 and 275 seconds. CONCLUSION: The top 10 algorithms from the Kaggle Data Science Bowl 2017 showed promising performance, but were still inferior to human readers. Future analysis will focus on understanding the strengths and weaknesses of the computer algorithms and the human readers and how these can be optimally combined. CLINICAL RELEVANCE/APPLICATION: Fully automatic algorithms using deep learning developed in a large-scale challenge show promising performance for lung cancer detection in chest CT, but performed inferior to radiologists in this subset of the test set.},
+  optnote   = {DIAG,RADIOLOGY},
+  owner     = {colin},
+  timestamp = {2019.12.19},
+}
+
+@Conference{Jaco19b,
+  author    = {Jacobs, Colin and van Ginneken, Bram},
+  title     = {Deep learning for detection and characterization of lung nodules},
+  booktitle = ESTI,
+  year      = {2019},
+  abstract  = {BODY: The success of deep learning, the implementation of lung cancer screening, and recent public challenges have created a revived interest for research of automatic nodule detection and characterization algorithms. In this talk, I will give an overview of deep learning for nodule detection and characterization. Public challenges, such as the LUNA16 challenge and the Kaggle Data Science Bowl 2017 challenge, and publicly available databases have been drivers for development of novel deep learning algorithms and the performance of these novel algorithms is very promising. However, there are remaining challenges that need to be solved. Almost all approaches still rely on only one scan, while a radiologist typically looks at all available scans and the clinical history of the patient. Next to this, integration of these algorithms into clinical practice is still not easy, and validation of algorithms on larger datasets and real-world data are needed to further validate these algorithms. TAKE HOME POINTS: 1) LUNA16 and Kaggle Data Science Bowl 2017 have shown the potential for deep learning for nodule detection and deep learning. 2) Integration of these algorithms into clinical practice is still suboptimal. 3) Validation of these algorithms on larger and modern datasets is needed to further validate these algorithms.},
+  optnote   = {DIAG,RADIOLOGY},
+  owner     = {colin},
+  timestamp = {2019.12.19},
 }
 
 @Conference{Jaco13b,
@@ -50276,7 +50306,6 @@ We present a model based on a deep CNN that is capable of identifying areas wher
   year     = {2019},
   url      = {https://arxiv.org/abs/1908.05621},
   abstract = {Purpose: To develop and validate a deep learning model for automatic segmentation of geographic atrophy (GA) in color fundus images (CFIs) and its application to study growth rate of GA. Participants: 409 CFIs of 238 eyes with GA from the Rotterdam Study (RS) and the Blue Mountain Eye Study (BMES) for model development, and 5,379 CFIs of 625 eyes from the Age-Related Eye Disease Study (AREDS) for analysis of GA growth rate. Methods: A deep learning model based on an ensemble of encoder-decoder architectures was implemented and optimized for the segmentation of GA in CFIs. Four experienced graders delineated GA in CFIs from RS and BMES. These manual delineations were used to evaluate the segmentation model using 5-fold cross-validation. The model was further applied to CFIs from the AREDS to study the growth rate of GA. Linear regression analysis was used to study associations between structural biomarkers at baseline and GA growth rate. A general estimate of the progression of GA area over time was made by combining growth rates of all eyes with GA from the AREDS set. Results: The model obtained an average Dice coefficient of 0.72 ± 0.26 on the BMES and RS. An intraclass correlation coefficient of 0.83 was reached between the automatically estimated GA area and the graders' consensus measures. Eight automatically calculated structural biomarkers (area, filled area, convex area, convex solidity, eccentricity, roundness, foveal involvement and perimeter) were significantly associated with growth rate. Combining all growth rates indicated that GA area grows quadratically up to an area of around 12 mm2, after which growth rate stabilizes or decreases. Conclusion: The presented deep learning model allowed for fully automatic and robust segmentation of GA in CFIs. These segmentations can be used to extract structural characteristics of GA that predict its growth rate.},
-  file     = {Lief19b.pdf:pdf\\Lief19b.pdf:PDF},
   optnote  = {DIAG},
 }
 
@@ -59357,7 +59386,6 @@ Technology Assessment programme.},
   url         = {https://arxiv.org/abs/1903.03349},
   abstract    = {There is a growing interest in the automated analysis of chest X-Ray (CXR) as a sensitive and inexpensive means of screening susceptible populations for pulmonary tuberculosis. In this work we evaluate the latest version of CAD4TB, a software platform designed for this purpose. Version 6 of CAD4TB was released in 2018 and is here tested on an independent dataset of 5565 CXR images with GeneXpert (Xpert) sputum test results available (854 Xpert positive subjects). A subset of 500 subjects (50% Xpert positive) was reviewed and annotated by 5 expert observers independently to obtain a radiological reference standard. The latest version of CAD4TB is found to outperform all previous versions in terms of area under receiver operating curve (ROC) with respect to both Xpert and radiological reference standards. Improvements with respect to Xpert are most apparent at high sensitivity levels with a specificity of 76% obtained at 90% sensitivity. When compared with the radiological reference standard, CAD4TB v6 also outperformed previous versions by a considerable margin and achieved 98% specificity at 90% sensitivity. No substantial difference was found between the performance of CAD4TB v6 and any of the various expert observers against the Xpert reference standard. A cost and efficiency analysis on this dataset demonstrates that in a standard clinical situation, operating at 90% sensitivity, users of CAD4TB v6 can process 132 subjects per day at an average cost per screen of \$5.95 per sub
 ject, while users of version 3 process only 85 subjects per day at a cost of \$8.41 per subject. At all tested operating points version 6 is shown to be more efficient and cost effective than any other version.},
-  file        = {Murp19.pdf:pdf\\Murp19.pdf:PDF},
   optnote     = {DIAG, RADIOLOGY},
 }
 
@@ -69985,24 +70013,18 @@ The evaluated AI system achieved a cancer detection accuracy comparable to an av
 }
 
 @Article{Rodr17b,
-  author       = {Rodriguez-Ruiz, Alejandro and Teuwen, Jonas and Vreemann, Suzan and Bouwman, Ramona W and van Engen, Ruben E and Karssemeijer, Nico and Mann, Ritse M and Gubern-Merida, Albert and Sechopoulos, Ioannis},
-  title        = {New reconstruction algorithm for digital breast tomosynthesis: better image quality for humans and computers.},
-  journal      = {Acta radiologica (Stockholm, Sweden : 1987)},
-  year         = {2017},
-  month        = jan,
-  pages        = {284185117748487},
-  issn         = {1600-0455},
-  doi          = {10.1177/0284185117748487},
-  abstract     = {Background The image quality of digital breast tomosynthesis (DBT) volumes depends greatly on the reconstruction algorithm. Purpose To compare two DBT reconstruction algorithms used by the Siemens Mammomat Inspiration system, filtered back projection (FBP), and FBP with iterative optimizations (EMPIRE), using qualitative analysis by human readers and detection performance of machine learning algorithms. Material and Methods Visual grading analysis was performed by four readers specialized in breast imaging who scored 100 cases reconstructed with both algorithms (70 lesions). Scoring (5-point scale: 1 = poor to 5 = excellent quality) was performed on presence of noise and artifacts, visualization of skin-line and Cooper's ligaments, contrast, and image quality, and, when present, lesion visibility. In parallel, a three-dimensional deep-learning convolutional neural network (3D-CNN) was trained (n = 259 patients, 51 positives with BI-RADS 3, 4, or 5 calcifications) and tested (n = 46 patients, nine positives), separately with FBP and EMPIRE volumes, to discriminate between samples with and without calcifications. The partial area under the receiver operating characteristic curve (pAUC) of each 3D-CNN was used for comparison. Results EMPIRE reconstructions showed better contrast (3.23 vs. 3.10, P = 0.010), image quality (3.22 vs. 3.03, P < 0.001), visibility of calcifications (3.53 vs. 3.37, P = 0.053, significant for one reader), and fewer artifacts (3.26 vs. 2.97, P < 0.001). The 3D-CNN-EMPIRE had better performance than 3D-CNN-FBP (pAUC-EMPIRE = 0.880 vs. pAUC-FBP = 0.857; P < 0.001). Conclusion The new algorithm provides DBT volumes with better contrast and image quality, fewer artifacts, and improved visibility of calcifications for human observers, as well as improved detection performance with deep-learning algorithms.},
-  country      = {England},
-  issn-linking = {0284-1851},
-  keywords     = {Digital breast tomosynthesis; deep learning; reconstruction algorithms; visual grading analysis},
-  nlm-id       = {8706123},
-  owner        = {NLM},
-  pmid         = {29254355},
-  pubmodel     = {Print-Electronic},
-  pubstatus    = {aheadofprint},
-  revised      = {2017-12-19},
+  author   = {Rodriguez-Ruiz, Alejandro and Teuwen, Jonas and Vreemann, Suzan and Bouwman, Ramona W and van Engen, Ruben E and Karssemeijer, Nico and Mann, Ritse M and Gubern-Merida, Albert and Sechopoulos, Ioannis},
+  title    = {New reconstruction algorithm for digital breast tomosynthesis: better image quality for humans and computers},
+  journal  = ACTR,
+  year     = {2017},
+  month    = jan,
+  pages    = {284185117748487},
+  doi      = {10.1177/0284185117748487},
+  abstract = {Background The image quality of digital breast tomosynthesis (DBT) volumes depends greatly on the reconstruction algorithm. Purpose To compare two DBT reconstruction algorithms used by the Siemens Mammomat Inspiration system, filtered back projection (FBP), and FBP with iterative optimizations (EMPIRE), using qualitative analysis by human readers and detection performance of machine learning algorithms. Material and Methods Visual grading analysis was performed by four readers specialized in breast imaging who scored 100 cases reconstructed with both algorithms (70 lesions). Scoring (5-point scale: 1 = poor to 5 = excellent quality) was performed on presence of noise and artifacts, visualization of skin-line and Cooper's ligaments, contrast, and image quality, and, when present, lesion visibility. In parallel, a three-dimensional deep-learning convolutional neural network (3D-CNN) was trained (n = 259 patients, 51 positives with BI-RADS 3, 4, or 5 calcifications) and tested (n = 46 patients, nine positives), separately with FBP and EMPIRE volumes, to discriminate between samples with and without calcifications. The partial area under the receiver operating characteristic curve (pAUC) of each 3D-CNN was used for comparison. Results EMPIRE reconstructions showed better contrast (3.23 vs. 3.10, P = 0.010), image quality (3.22 vs. 3.03, P < 0.001), visibility of calcifications (3.53 vs. 3.37, P = 0.053, significant for one reader), and fewer artifacts (3.26 vs. 2.97, P < 0.001). The 3D-CNN-EMPIRE had better performance than 3D-CNN-FBP (pAUC-EMPIRE = 0.880 vs. pAUC-FBP = 0.857; P < 0.001). Conclusion The new algorithm provides DBT volumes with better contrast and image quality, fewer artifacts, and improved visibility of calcifications for human observers, as well as improved detection performance with deep-learning algorithms.},
+  file     = {Rodr17b.pdf:pdf\\Rodr17b.pdf:PDF},
+  optnote  = {RADIOLOGY,DIAG},
+  owner    = {NLM},
+  pmid     = {29254355},
 }
 
 @Article{Rodr18b,
@@ -76280,8 +76302,9 @@ Conclusions: The polynomial model, using both patient characteristics and baseli
   eprint   = {https://bjo.bmj.com/content/early/2018/06/19/bjophthalmol-2018-312258.full.pdf},
   url      = {https://bjo.bmj.com/content/early/2018/06/19/bjophthalmol-2018-312258},
   abstract = {To investigate retinal microaneurysms in patients with diabetic macular oedema (DME) by optical coherence tomography angiography (OCTA) according to their location and morphology in relationship to their clinical properties, leakage on fundus fluorescein angiography (FFA) and retinal thickening on structural OCT.},
+  file     = {Schr19a.pdf:pdf\\Schr19a.pdf:PDF},
   optnote  = {DIAG, RADIOLOGY},
-  pmid     = { 29925511},
+  pmid     = {29925511},
 }
 
 @Conference{Schr11,
@@ -78133,6 +78156,28 @@ Conclusions: The polynomial model, using both patient characteristics and baseli
   revised      = {2018-03-15},
 }
 
+@Conference{Silv19,
+  author    = {Silva, Mario and Milanese, Gianluca and Sabia, Frederica and Jacobs, Colin and van Ginneken, Bram and Prokop, Mathias and Schaefer-Prokop, Cornelia and Sestini, Stefano and Marchiano, Alfonso and Sverzellati, Nicola and Pastorino, Ugo},
+  title     = {Lung Cancer Screening in NLST Eligibles: Tailoring Annual Low-Dose Computed Tomography by Post-Test Risk Stratification},
+  booktitle = RSNA,
+  year      = {2019},
+  abstract  = {PURPOSE: To calculate the risk of lung cancer (LC) in 1 and 3 years after baseline low-dose computed tomography (LDCT), in screenees selected by National Lung Screening Trial (NLST) criteria. METHOD AND MATERIALS: For the aim of this post-hoc analysis, screenees from a prospective lung cancer screening (LCS) trial were retrospectively selected: age>=55years, pack-years>=30. Pre-test metrics: baseline demographics, medical interview, and pulmonary function test. Post-test metrics: retrospective LDCT reading by FDA-approved workstation for LCS, featuring computer aided diagnosis (CAD) and advanced semi-automatic algorithm for volumetric segmentation of nodule. Solid nodules were classified into 3 categories: 1)no nodule or nodule 1-112mm^3; 2)nodule 113-260mm^3; 3)nodule>260mm^3. Subsolid nodules were assigned either category 2(non-solid or part-solid nodules with solid component>5mm) or category 3(solid component>=5mm). The highest category was used for screenee-wise risk assessment. The primary outcome was LC diagnosis at 1 year or 3 years; the secondary outcome was the stage of LC. The Chi squared test was used to test the association between metrics and the primary outcome at 1 or 3 years. The risk of LC in 1 or 3 years was calculated by univariate and multivariate models. RESULTS: In 1,248 NLST-eligible screenees, LC frequency was 1.2% at 1 year and 2.3% at 3 years. At 1 year, category 3 was the only predictor of LC risk in multivariate model (odds ratio 79.84 p<0.001), confirming that early follow up by LDCT (e.g.3months) is needed for characterisation of such nodules. At 3 years, LC risk was predicted by category 2 (OR5.99 p=0.009) and 3 (OR26.55 p<001), Tiffeneau<70% (OR 2.75 p=0.024). LCS simulation with triennial screening rounds for category 1 and selective annual round for category 2 and 3 (29% in our population) showed 35% reduction of LDCT through 3 years. CONCLUSION: Annual LCS could be selectively offered to 30% of NLST eligible screenees, while longer interval might be safe in those with category 1. Validation of volumetric thresholds is granted through multiple software vendors. CLINICAL RELEVANCE/APPLICATION: LCS strategy can be optimised by tailoring annual LDCT to a minority of subjects at high risk, while longer screening intervals could be a safe strategy for low risk subjects yielding substantial reduction of LDCT burden (radiation and cost). This model is being prospectively tested in a LCS trial with LDCT every 3 years},
+  optnote   = {DIAG,RADIOLOGY},
+  owner     = {colin},
+  timestamp = {2019.12.19},
+}
+
+@Conference{Silv19a,
+  author    = {Silva, Mario and Milanese, Gianluca and Sabia, Frederica and Jacobs, Colin and van Ginneken, Bram and Prokop, Mathias and Schaefer-Prokop, Cornelia and Marchiano, Alfonso and Sverzellati, Nicola and Pastorino, Ugo},
+  title     = {Lung cancer risk after baseline round of screening: Only 20% of NLST eligibles require annual round},
+  booktitle = ESTI,
+  year      = {2019},
+  abstract  = {PURPOSE/OBJECTIVES: To calculate the risk of lung cancer (LC) in 1 year and 3 years after baseline low-dose computed tomography (LDCT) in high-risk subjects selected by the National Lung Cancer Screening Trial (NLST) criteria. METHODS AND MATERIALS: Subjects from the Multicentric Italian Lung Detection (MILD) trial were selected according to NLST criteria: age ≥55 years and pack-years ≥30. Baseline characteristics were: smoking status (former/current), gender, percent of predicted forced expiratory volume in first second (FEV 1% pred, 90% threshold), Tiffeneau ratio (70% threshold), nodules at baseline LDCT. The risk of LC in 1 and 3 years was calculated by multivariate models. RESULTS: In 1,248 NLST eligible screenees, LC frequency was 1.2% at 1year, 2.6% at 3 years. At 1 year, nodule volume on LDCT was the only predictor of LC risk (volume >250mm3, odds ratio (OR) 34.25, p=0.0009). At 3 years, the risk of LC was predicted by: nodule volume 113-250 mm3 (OR9.52 p=0.01), nodule volume >250mm3 (OR29.07, p<0.001), Tiffeneau ≤70% (OR2.08 p=0.0195). A simulation of triennial screening rounds, with selective annual round only for nodule volume ≥113mm3 (19,9% in our population) showed 40% reduction of LDTC through 3 years, and 80% LDCT saving at each annual round. CONCLUSION: Annual round is worthwhile for nodule ≥113mm3 (about 20% in our population). Screening every 3 years can safely reduce the LDCT burden for nodule <113mm3 (about 80% in our population).},
+  optnote   = {DIAG,RADIOLOGY},
+  owner     = {colin},
+  timestamp = {2019.12.19},
+}
+
 @Article{Simi13,
   author          = {Siminas, Sotirios and Caswell, Mark and Kenny, Simon E},
   title           = {Hemophagocytic lymphohistiocytosis mimicking surgical symptoms and complications: lessons learned from four cases.},
@@ -78284,7 +78329,6 @@ Conclusions: The polynomial model, using both patient characteristics and baseli
   eprinttype  = {arXiv},
   url         = {https://arxiv.org/pdf/1902.09063.pdf},
   abstract    = {Semantic segmentation of medical images aims to associate a pixel with a label in a medical image without human initialization. The success of semantic segmentation algorithms is contingent on the availability of high-quality imaging data with corresponding labels provided by experts. We sought to create a large collection of annotated medical image datasets of various clinically relevant anatomies available under open source license to facilitate the development of semantic segmentation algorithms. Such a resource would allow: 1) objective assessment of general-purpose segmentation methods through comprehensive benchmarking and 2) open and free access to medical image data for any researcher interested in the problem domain. Through a multi-institutional effort, we generated a large, curated dataset representative of several highly variable segmentation tasks that was used in a crowd-sourced challenge - the Medical Segmentation Decathlon held during the 2018 Medical Image Computing and Computer Aided Interventions Conference in Granada, Spain. Here, we describe these ten labeled image datasets so that these data may be effectively reused by the research community.},
-  file        = {Simp19.pdf:pdf\\Simp19.pdf:PDF},
   optnote     = {RADIOLOGY, DIAG},
 }
 
@@ -86966,7 +87010,6 @@ Phenotypic discordance between siblings with STGD1 carrying the same ABCA4 varia
   volume    = {7},
   issue     = {1},
   pages     = {51557-51569},
-  issn      = {2169-3536},
   doi       = {10.1109/ACCESS.2019.2910348},
   url       = {https://ieeexplore.ieee.org/document/8686082},
   abstract  = {4D CT imaging has great potential for use in stroke workup. A fully convolutional neural network (CNN) for 3D multiclass segmentation in 4D CT is presented, which can be trained end-to-end from sparse 2D annotations. The CNN was trained and validated on 42 4D CT acquisitions of the brain of patients with suspicion of acute ischemic stroke. White matter, gray matter, cerebrospinal fluid, and vessels were annotated by two trained observers. The mean Dice coefficients, contour mean distances, and absolute volume differences were respectively 0.87±0.04, 0.52±0.47 mm, and 11.78±9.55 \% on a separate test set of five patients, which were similar to the average interobserver variability scores of 0.88±0.03, 0.72±0.93 mm, and 8.86±7.65 \% outperforming the current state-of-the-art. The proposed method is therefore a promising deep neural network for multiclass segmentation in 4D spatiotemporal imaging data.},
@@ -99704,8 +99747,8 @@ early in-treatment response in non-small cell lung cancer (NSCLC) are described.
 }
 
 @Article{Blek19,
-  author   = {Jeroen Bleker and Thomas Kwee and Rudi Dierckx and IgleJan deJong and Henkjan Huisman and Derya Yakar},
-  title    = {Multiparametric MRI and auto-fixed volume of interest-based radiomics signature for clinically significant peripheral zone prostate cancer},
+  author   = {Jeroen Bleker and Thomas Kwee and Rudi Dierckx and IgleJan de Jong and Henkjan Huisman and Derya Yakar},
+  title    = {Multiparametric {MRI} and auto-fixed volume of interest-based radiomics signature for clinically significant peripheral zone prostate cancer},
   journal  = ER,
   year     = {2019},
   month    = {september},
@@ -100280,6 +100323,17 @@ The phenotype of CS PZ PCa lesions can be quantified using a radiomics approach 
   optnote  = {RADIOLOGY,AXTI},
 }
 
+@Conference{Grob19b,
+  author    = {Grob, Dagmar and Oostveen, Luuk J. and Jacobs, Colin and Prokop, Mathias and Schaefer-Prokop, Cornelia and Sechopoulos, Ioannis and Brink, Monique},
+  title     = {Intra-patient comparison of pulmonary nodule enhancement in subtraction CT and dual-energy CT},
+  booktitle = ESTI,
+  year      = {2019},
+  abstract  = {PURPOSE/OBJECTIVES: Subtraction CT (SCT) is a new software-based imaging modality that has the same diagnostic performance as dual-energy CT (DECT) in pulmonary embolism (PE) detection, but its performance for other applications is not investigated yet. In this study we aimed to determine the capability of SCT in depicting benign and malignant pulmonary nodule enhancement by comparing it to that of DECT. METHODS AND MATERIALS: We identified 29 patients with solid pulmonary nodules (≥ 4 mm) in a cohort of 295 consecutive patients recruited for a prospective study on PE. Patients were worked up or followed for at least 20 months to obtain a standard of reference. In total, 96 nodules were investigated (72 malignant, 24 benign). Patients in this study had received a pre-contrast CT at 100 kV prior to a dual-energy CT angiography (CTA) at 100 and 140 kV (Siemens Definition Flash, Germany), with 60 ml of iodinated contrast (300 mg I/ml) followed by 40 ml saline flush injected at 5 ml/s. Scan acquisition was 5 s after reaching a relative threshold enhancement (60 HU) in the pulmonary trunk. For SCT, iodine maps were obtained by subtracting the pre contrast from the contrast-enhanced scan after non-rigid registration (Canon Medical Systems, Japan). Nodules were annotated and volumetrically segmented on the CTA on a lung screening workstation (CIRRUS Lung Screening, The Netherlands) and mean enhancement calculated. Student’s t-test was used for statistical testing. RESULTS: Mean enhancement of the nodules was significantly higher for SCT than for DECT (34.6±12.7 vs 25.7±20.8 HU; p<0.001). Mean enhancement in malignant and benign nodules was 35.5±11.7 HU and 31.9±15.4 HU on SCT (p=0.24), and 26.6±20.7 HU and 22.8±21.4 HU on DECT (p=0.44), respectively. Dose-length-product was slightly lower for SCT than DECT (156 and 163 mGy·cm; p<0.001). CONCLUSION: Subtraction CT shows higher nodule enhancement compared to dual-energy CT. As expected, due to the use of early acquisition, CTA for PE cannot be used to characterize incidental nodules as benign or malignant. However, previous studies have shown the feasibility of nodule characterization with DECT with late acquisition. Therefore, given that it results in better enhancement depiction, it is expected that, SCT with optimized timing could be a promising development for improved nodule characterization at a comparable radiation dose to DECT, without the need for dedicated additional hardware.},
+  optnote   = {RADIOLOGY,DIAG,AXTI},
+  owner     = {colin},
+  timestamp = {2019.12.19},
+}
+
 @Article{Caba19a,
   author   = {Caballo, M. and Michielsen, K. and Fedon, C. and Sechopoulos, I.},
   title    = {Towards 4D dedicated breast CT perfusion imaging of cancer: development and validation of computer simulated images.},
@@ -100516,7 +100570,7 @@ that the method is accurate and approaches the performance of expert manual anno
 @Article{Putz19,
   author   = {Putzky, Patrick and Karkalousos, Dimitrios and Teuwen, Jonas and Moriakov, Nikita and Bakker, Bart and Caan, Matthan and Welling, Max},
   title    = {i-RIM applied to the fastMRI challenge},
-  journal  = {arXiV:1910.08952},
+  journal  = {arXiv:1910.08952},
   year     = {2019},
   abstract = {We, team AImsterdam, summarize our submission to the fastMRI challenge (Zbontar et al., 2018). Our approach builds on recent advances in invertible learning to infer models as presented in Putzky and Welling (2019). Both, our single-coil and our multi-coil model share the same basic architecture.},
   file     = {Putz19.pdf:pdf\\Putz19.pdf:PDF},
@@ -100533,7 +100587,7 @@ that the method is accurate and approaches the performance of expert manual anno
   copromotor  = {M. Brink, I. Sechopoulos},
   file        = {:pdf/Grob19.pdf:PDF;:png/publications/Grob19 - Functional CT Imaging of the Lung_ Substraction CT As a Novel Technique.png:PNG image},
   optmonth    = {December 16},
-  optnote     = {RADIOLOGY, AXTI},
+  optnote     = {RADIOLOGY, AXTI, DIAG},
   promotor    = {M. Prokop},
   school      = {Radboud University, Nijmegen, The Netherlands},
 }
@@ -100565,8 +100619,8 @@ that the method is accurate and approaches the performance of expert manual anno
 
 @Article{Bakk19,
   author          = {Bakker, Marije F and de Lange, Stéphanie V and Pijnappel, Ruud M and Mann, Ritse M and Peeters, Petra H M and Monninkhof, Evelyn M and Emaus, Marleen J and Loo, Claudette E and Bisschops, Robertus H C and Lobbes, Marc B I and de Jong, Matthijn D F and Duvivier, Katya M and Veltman, Jeroen and Karssemeijer, Nico and de Koning, Harry J and van Diest, Paul J and Mali, Willem P T M and van den Bosch, Maurice A A J and Veldhuis, Wouter B and van Gils, Carla H and DENSE Trial Study Group},
-  title           = {Supplemental MRI Screening for Women with Extremely Dense Breast Tissue.},
-  journal         = {The New England journal of medicine},
+  title           = {Supplemental MRI Screening for Women with Extremely Dense Breast Tissue},
+  journal         = NEJM,
   year            = {2019},
   volume          = {381},
   issue           = {22},
@@ -100574,10 +100628,10 @@ that the method is accurate and approaches the performance of expert manual anno
   pages           = {2091--2102},
   issn            = {1533-4406},
   doi             = {10.1056/NEJMoa1903986},
-  __markedentry   = {[z598041:]},
   abstract        = {Extremely dense breast tissue is a risk factor for breast cancer and limits the detection of cancer with mammography. Data are needed on the use of supplemental magnetic resonance imaging (MRI) to improve early detection and reduce interval breast cancers in such patients. In this multicenter, randomized, controlled trial in the Netherlands, we assigned 40,373 women between the ages of 50 and 75 years with extremely dense breast tissue and normal results on screening mammography to a group that was invited to undergo supplemental MRI or to a group that received mammography screening only. The groups were assigned in a 1:4 ratio, with 8061 in the MRI-invitation group and 32,312 in the mammography-only group. The primary outcome was the between-group difference in the incidence of interval cancers during a 2-year screening period. The interval-cancer rate was 2.5 per 1000 screenings in the MRI-invitation group and 5.0 per 1000 screenings in the mammography-only group, for a difference of 2.5 per 1000 screenings (95% confidence interval [CI], 1.0 to 3.7; P<0.001). Of the women who were invited to undergo MRI, 59% accepted the invitation. Of the 20 interval cancers that were diagnosed in the MRI-invitation group, 4 were diagnosed in the women who actually underwent MRI (0.8 per 1000 screenings) and 16 in those who did not accept the invitation (4.9 per 1000 screenings). The MRI cancer-detection rate among the women who actually underwent MRI screening was 16.5 per 1000 screenings (95% CI, 13.3 to 20.5). The positive predictive value was 17.4% (95% CI, 14.2 to 21.2) for recall for additional testing and 26.3% (95% CI, 21.7 to 31.6) for biopsy. The false positive rate was 79.8 per 1000 screenings. Among the women who underwent MRI, 0.1% had either an adverse event or a serious adverse event during or immediately after the screening. The use of supplemental MRI screening in women with extremely dense breast tissue and normal results on mammography resulted in the diagnosis of significantly fewer interval cancers than mammography alone during a 2-year screening period. (Funded by the University Medical Center Utrecht and others; DENSE ClinicalTrials.gov number, NCT01315015.).},
   citation-subset = {AIM, IM},
   country         = {United States},
+  file            = {Bakk19.pdf:pdf\\Bakk19.pdf:PDF},
   investigator    = {van Gils, C H and Bakker, M F and de Lange, S V and Veldhuis, W B and Pijnappel, R M and Emaus, M J and Peeters, P H M and Monninkhof, E M and Fernandez-Gallardo, M A and Mali, W P Th M and van den Bosch, M A A J and van Diest, P J and Mann, R M and Mus, R and Karssemeijer, N and Loo, C E and de Koekkoek-Doll, P K and Winter-Warnars, H A O and Bisschops, R H C and Kock, M C J M and Storm, R K and van der Valk, P H M and Lobbes, M B I and Gommers, S and de Jong, M D F and Rutten, M J C M and Duvivier, K M and de Graaf, P and Veltman, J and Bourez, R L J H and de Koning, H J},
   issn-linking    = {0028-4793},
   nlm-id          = {0255562},
@@ -100596,12 +100650,11 @@ that the method is accurate and approaches the performance of expert manual anno
   year            = {2019},
   month           = nov,
   issn            = {1755-3768},
-  file     		  = {Gonz19.pdf:pdf\\Gonz19.pdf:PDF},
   doi             = {10.1111/aos.14306},
-  __markedentry   = {[z598041:6]},
   abstract        = {To validate the performance of a commercially available, CE-certified deep learning (DL) system, RetCAD v.1.3.0 (Thirona, Nijmegen, The Netherlands), for the joint automatic detection of diabetic retinopathy (DR) and age-related macular degeneration (AMD) in colour fundus (CF) images on a dataset with mixed presence of eye diseases. Evaluation of joint detection of referable DR and AMD was performed on a DR-AMD dataset with 600 images acquired during routine clinical practice, containing referable and non-referable cases of both diseases. Each image was graded for DR and AMD by an experienced ophthalmologist to establish the reference standard (RS), and by four independent observers for comparison with human performance. Validation was furtherly assessed on Messidor (1200 images) for individual identification of referable DR, and the Age-Related Eye Disease Study (AREDS) dataset (133 821 images) for referable AMD, against the corresponding RS. Regarding joint validation on the DR-AMD dataset, the system achieved an area under the ROC curve (AUC) of 95.1% for detection of referable DR (SE = 90.1%, SP = 90.6%). For referable AMD, the AUC was 94.9% (SE = 91.8%, SP = 87.5%). Average human performance for DR was SE = 61.5% and SP = 97.8%; for AMD, SE = 76.5% and SP = 96.1%. Regarding detection of referable DR in Messidor, AUC was 97.5% (SE = 92.0%, SP = 92.1%); for referable AMD in AREDS, AUC was 92.7% (SE = 85.8%, SP = 86.0%). The validated system performs comparably to human experts at simultaneous detection of DR and AMD. This shows that DL systems can facilitate access to joint screening of eye diseases and become a quick and reliable support for ophthalmological experts.},
   citation-subset = {IM},
   country         = {England},
+  file            = {Gonz19.pdf:pdf\\Gonz19.pdf:PDF},
   issn-linking    = {1755-375X},
   keywords        = {age-related macular degeneration; automated detection; deep learning; diabetic retinopathy; observer study; validation},
   nlm-id          = {101468102},
@@ -100616,14 +100669,17 @@ that the method is accurate and approaches the performance of expert manual anno
 @Article{Ayat19,
   author   = {Ayatollahi, Fazael and Shokouhi, Shahriar B. and Teuwen, Jonas},
   title    = {{Differentiating Benign and Malignant Mass and non-Mass Lesions in Breast DCE-MRI using Normalized Frequency-based Features}},
-  journal  = {International Journal of Computer Assisted Radiology and Surgery},
+  journal  = IJCARS,
   year     = {2019},
+  doi      = {10.1007/s11548-019-02103-z},
   abstract = {{Purpose: In this study we propose a new computer-aided diagnosis (CADx) to distinguish between malign and benign mass and non-mass lesions in breast DCE-MRI. For this purpose, we introduce new frequency textural features.
 Methods: In this paper we propose novel normalized frequency-based features. These are obtained by applying the dual-tree complex wavelet transform to MRI slices containing a lesion for specific decomposition levels. The low-pass and band-pass frequency coefficients of the dual-tree complex wavelet transform represent the general shape and texture features respectively of the lesion. The extraction of these features is computationally efficient. We employ a support vector machine (SVM) to classify the lesions, and investigate modified cost functions and under- and oversampling strategies to handle the class imbalance. 
 Results: The proposed method has been tested on a dataset of 80 patients containing 103 lesions. An area under the curve (AUC) of 0.98 for the mass and 0.94 for the non-mass lesions is obtained. Similarly, accuracies of 96.9% and 89.8%, sensitivities of 93.8% and 84.6% and specificities of 98% and 92.3% are obtained for the mass and non-mass lesions respectively.
 Conclusions: Normalized frequency-based features can characterize benign and malignant lesions efficiently in both mass and non-mass like lesions. Additionally, the combination of normalized frequency-based features and three dimensional shape descriptors improve the CADx performance.
 }},
+  file     = {Ayat19.pdf:pdf\\Ayat19.pdf:PDF},
   optnote  = {RADIOLOGY,DIAG,INPRESS},
+  pmid     = {31838643},
 }
 
 @Article{Deba19,
@@ -100652,7 +100708,7 @@ Conclusions: Normalized frequency-based features can characterize benign and mal
 }
 
 @Article{Band19a,
-  author   = {Bándi, Péter and Balkenhol, Maschenka and van Ginneken, Bram and van der Laak, Jeroen and Litjens, Geert},
+  author   = {B\'andi, P. and Balkenhol, Maschenka and van Ginneken, Bram and van der Laak, Jeroen and Litjens, Geert},
   title    = {Resolution-agnostic tissue segmentation in whole-slide histopathology images with convolutional neural networks},
   journal  = PRJ,
   year     = {2019},
@@ -100660,6 +100716,7 @@ Conclusions: Normalized frequency-based features can characterize benign and mal
   volume   = {7},
   pages    = {e8242},
   doi      = {https://doi.org/10.7717/peerj.8242},
+  pmid     = {31871843},
   url      = {https://peerj.com/articles/8242/},
   abstract = {Modern pathology diagnostics is being driven toward large scale digitization of microscopic tissue sections. A prerequisite for its safe implementation is the guarantee that all tissue present on a glass slide can also be found back in the digital image. Whole-slide scanners perform a tissue segmentation in a low resolution overview image to prevent inefficient high-resolution scanning of empty background areas. However, currently applied algorithms can fail in detecting all tissue regions.
 In this study, we developed convolutional neural networks to distinguish tissue from background. We collected 100 whole-slide images of 10 tissue samples—staining categories from five medical centers for development and testing. Additionally, eight more images of eight unfamiliar categories were collected for testing only. We compared our fully-convolutional neural networks to three traditional methods on a range of resolution levels using Dice score and sensitivity.
@@ -100681,6 +100738,154 @@ We also tested whether a single neural network can perform equivalently to multi
   abstract = {Tumor budding is a promising and cost-effective biomarker with strong prognostic value in colorectal cancer. However, challenges related to interobserver variability persist. Such variability may be reduced by immunohistochemistry and computer-aided tumor bud selection. Development of computer algorithms for this purpose requires unequivocal examples of individual tumor buds. As such, we undertook a large-scale, international, and digital observer study on individual tumor bud assessment. From a pool of 46 colorectal cancer cases with tumor budding, 3000 tumor bud candidates were selected, largely based on digital image analysis algorithms. For each candidate bud, an image patch (size 256 × 256 µm) was extracted from a pan cytokeratin-stained whole-slide image. Members of an International Tumor Budding Consortium (n = 7) were asked to categorize each candidate as either (1) tumor bud, (2) poorly differentiated cluster, or (3) neither, based on current definitions. Agreement was assessed with Cohen’s and Fleiss Kappa statistics. Fleiss Kappa showed moderate overall agreement between observers (0.42 and 0.51), while Cohen’s Kappas ranged from 0.25 to 0.63. Complete agreement by all seven observers was present for only 34% of the 3000 tumor bud candidates, while 59% of the candidates were agreed on by at least five of the seven observers. Despite reports of moderate-to-substantial agreement with respect to tumor budding grade, agreement with respect to individual pan cytokeratin-stained tumor buds is moderate at most. A machine learning approach may prove especially useful for a more robust assessment of individual tumor buds.},
   file     = {Bokh19b.pdf:pdf\\Bokh19b.pdf:PDF},
   optnote  = {DIAG, RADIOLOGY, INPRESS},
+  pmid     = {31844269},
+}
+
+@InProceedings{Mori20,
+  author    = {Moriakov, N. and Adler, J. and Teuwen, J.},
+  title     = {Kernel of CycleGAN as a principal homogeneous space},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2020},
+  url       = {https://openreview.net/forum?id=B1eWOJHKvB},
+  abstract  = {Unpaired image-to-image translation has attracted significant interest due to the invention of CycleGAN, a method which utilizes a combination of adversarial and cycle consistency losses to avoid the need for paired data. It is known that the CycleGAN problem might admit multiple solutions, and our goal in this paper is to analyze the space of exact solutions and to give perturbation bounds for approximate solutions. We show theoretically that the exact solution space is invariant with respect to automorphisms of the underlying probability spaces, and, furthermore, that the group of automorphisms acts freely and transitively on the space of exact solutions. We examine the case of zero pure CycleGAN loss first in its generality, and, subsequently, expand our analysis to approximate solutions for extended CycleGAN loss where identity loss term is included. In order to demonstrate that these results are applicable, we show that under mild conditions nontrivial smooth automorphisms exist. Furthermore, we provide empirical evidence that neural networks can learn these automorphisms with unexpected and unwanted results. We conclude that finding optimal solutions to the CycleGAN loss does not necessarily lead to the envisioned result in image-to-image translation tasks and that underlying hidden symmetries can render the result useless.},
+  optnote   = {DIAG, RADIOLOGY},
+}
+
+@Article{Pinc19a,
+  author   = {Hans Pinckaers and Bram van Ginneken and Geert Litjens},
+  title    = {Streaming convolutional neural networks for end-to-end learning with multi-megapixel images},
+  journal  = {arXiv:1911.04432},
+  year     = {2019},
+  abstract = {Due to memory constraints on current hardware, most convolution neural networks (CNN) are trained on sub-megapixel images. For example, most popular datasets in computer vision contain images much less than a megapixel in size (0.09MP for ImageNet and 0.001MP for CIFAR-10). In some domains such as medical imaging, multi-megapixel images are needed to identify the presence of disease accurately. We propose a novel method to directly train convolutional neural networks using any input image size end-to-end. This method exploits the locality of most operations in modern convolutional neural networks by performing the forward and backward pass on smaller tiles of the image. In this work, we show a proof of concept using images of up to 66-megapixels (8192x8192), saving approximately 50GB of memory per image. Using two public challenge datasets, we demonstrate that CNNs can learn to extract relevant information from these large images and benefit from increasing resolution. We improved the area under the receiver-operating characteristic curve from 0.580 (4MP) to 0.706 (66MP) for metastasis detection in breast cancer (CAMELYON17). We also obtained a Spearman correlation metric approaching state-of-the-art performance on the TUPAC16 dataset, from 0.485 (1MP) to 0.570 (16MP). Code to reproduce a subset of the experiments is available at https://github.com/DIAGNijmegen/StreamingCNN.},
+  optnote  = {DIAG},
+}
+
+@Article{Maie19a,
+  author   = {Lena Maier-Hein and Annika Reinke and Michal Kozubek and Anne L. Martel and Tal Arbel and Matthias Eisenmann and Allan Hanbuary and Pierre Jannin and Henning Müller and Sinan Onogur and Julio Saez-Rodriguez and Bram van Ginneken and Annette Kopp-Schneider and Bennett Landman},
+  title    = {BIAS: Transparent reporting of biomedical image analysis challenges},
+  journal  = {arXiv:1910.04071},
+  year     = {2019},
+  abstract = {The number of biomedical image analysis challenges organized per year is steadily increasing. These international competitions have the purpose of benchmarking algorithms on common data sets, typically to identify the best method for a given problem. Recent research, however, revealed that common practice related to challenge reporting does not allow for adequate interpretation and reproducibility of results. To address the discrepancy between the impact of challenges and the quality (control), the Biomedical I mage Analysis ChallengeS (BIAS) initiative developed a set of recommendations for the reporting of challenges. The BIAS statement aims to improve the transparency of the reporting of a biomedical image analysis challenge regardless of field of application, image modality or task category assessed. This article describes how the BIAS statement was developed and presents a checklist which authors of biomedical image analysis challenges are encouraged to include in their submission when giving a paper on a challenge into review. The purpose of the checklist is to standardize and facilitate the review process and raise interpretability and reproducibility of challenge results by making relevant information explicit.},
+  optnote  = {DIAG},
+}
+
+@InProceedings{Oude19a,
+  author    = {van der Ouderaa, T. F. A. and Worrall, D. E. and van Ginneken, B.},
+  title     = {Chest {CT} Super-resolution and Domain-adaptation using Memory-efficient {3D} Reversible {GANs}},
+  booktitle = MIDL,
+  year      = {2019},
+  url       = {https://openreview.net/forum?id=SkxueFsiFV},
+  abstract  = {Medical imaging data are typically large in size. As a result, it can be difficult to train deep neural models on them. The activations of invertible neural networks do not have to be stored to perform backpropagation, therefore such networks can be used to save memory when handling large data volumes. We use a technique called additive coupling to obtain a memory-efficient partially-reversible image-to-image translation model. With this model, we perform a 3D super-resolution and 3D domain-adaptation task, on both paired and unpaired CT scan data. Additionally, we demonstrate experimentally that the model requires significantly less GPU memory than models without reversibility. samples as in or out-of distribution, our method achieves an AUC score of 0.99.},
+  file      = {:pdf/Oude19a.pdf:PDF},
+  optnote   = {RADIOLOGY,DIAG},
+}
+
+@MastersThesis{Kok19,
+  author    = {Michel Kok},
+  title     = {Metastases Detection in Lymph Nodes using Transfer Learning},
+  year      = {2019},
+  file      = {:pdf/Kok19.pdf:PDF},
+  optnote   = {DIAG},
+  owner     = {geert},
+  school    = {Radboud University},
+  timestamp = {2019.07.01},
+}
+
+@MastersThesis{Derc19,
+  author    = {Koen Dercksen},
+  title     = {Prostate Cancer Classiﬁcation and Label Scarcity},
+  year      = {2019},
+  file      = {:pdf/Derc19.pdf:PDF},
+  optnote   = {DIAG},
+  owner     = {geert},
+  school    = {Radboud University},
+  timestamp = {2019.07.01},
+}
+
+@Article{Boer20,
+  author  = {Boers, Tim and Hu, Yipeng and Gibson, Eli and Barratt, Dean and Bonmati, Ester and Krdzalic, Jasenko and van der Heijden, Ferdi and Hermans, John and Huisman, Henkjan},
+  title   = {Interactive 3D U-net for the Segmentation of the Pancreas in Computed Tomography Scans},
+  journal = PMB,
+  year    = {2020},
+  optnote = {RADIOLOGY,DIAG,INPRESS},
+}
+
+@Article{Oken11,
+  author          = {Oken, Martin M and Hocking, Willam G and Kvale, Paul A and Andriole, Gerald L and Buys, Saundra S and Church, Timothy R and Crawford, E David and Fouad, Mona N and Isaacs, Claudine and Reding, Douglas J and Weissfeld, Joel L and Yokochi, Lance A and O'Brien, Barbara and Ragard, Lawrence R and Rathmell, Joshua M and Riley, Thomas L and Wright, Patrick and Caparaso, Neil and Hu, Ping and Izmirlian, Grant and Pinsky, Paul F and Prorok, Philip C and Kramer, Barnett S and Miller, Anthony B and Gohagan, John K and Berg, Christine D and PLCO Project Team},
+  title           = {Screening by chest radiograph and lung cancer mortality: the Prostate, Lung, Colorectal, and Ovarian (PLCO) randomized trial.},
+  journal         = {JAMA},
+  year            = {2011},
+  volume          = {306},
+  issue           = {17},
+  month           = nov,
+  pages           = {1865--1873},
+  issn            = {1538-3598},
+  doi             = {10.1001/jama.2011.1591},
+  abstract        = {The effect on mortality of screening for lung cancer with modern chest radiographs is unknown. To evaluate the effect on mortality of screening for lung cancer using radiographs in the Prostate, Lung, Colorectal, and Ovarian (PLCO) Cancer Screening Trial. Randomized controlled trial that involved 154,901 participants aged 55 through 74 years, 77,445 of whom were assigned to annual screenings and 77,456 to usual care at 1 of 10 screening centers across the United States between November 1993 and July 2001. The data from a subset of eligible participants for the National Lung Screening Trial (NLST), which compared chest radiograph with spiral computed tomographic (CT) screening, were analyzed. Participants in the intervention group were offered annual posteroanterior view chest radiograph for 4 years. Diagnostic follow-up of positive screening results was determined by participants and their health care practitioners. Participants in the usual care group were offered no interventions and received their usual medical care. All diagnosed cancers, deaths, and causes of death were ascertained through the earlier of 13 years of follow-up or until December 31, 2009. Mortality from lung cancer. Secondary outcomes included lung cancer incidence, complications associated with diagnostic procedures, and all-cause mortality. Screening adherence was 86.6% at baseline and 79% to 84% at years 1 through 3; the rate of screening use in the usual care group was 11%. Cumulative lung cancer incidence rates through 13 years of follow-up were 20.1 per 10,000 person-years in the intervention group and 19.2 per 10,000 person-years in the usual care group (rate ratio [RR]; 1.05, 95% CI, 0.98-1.12). A total of 1213 lung cancer deaths were observed in the intervention group compared with 1230 in usual care group through 13 years (mortality RR, 0.99; 95% CI, 0.87-1.22). Stage and histology were similar between the 2 groups. The RR of mortality for the subset of participants eligible for the NLST, over the same 6-year follow-up period, was 0.94 (95% CI, 0.81-1.10). Annual screening with chest radiograph did not reduce lung cancer mortality compared with usual care. clinicaltrials.gov Identifier: NCT00002540.},
+  citation-subset = {AIM, IM},
+  completed       = {2011-11-08},
+  country         = {United States},
+  issn-linking    = {0098-7484},
+  keywords        = {Aged; Cause of Death; Female; Humans; Incidence; Lung Neoplasms, diagnostic imaging, mortality; Male; Mass Screening, statistics & numerical data; Middle Aged; Mortality, trends; Radiography, Thoracic; United States, epidemiology},
+  nlm-id          = {7501160},
+  owner           = {NLM},
+  pii             = {jama.2011.1591},
+  pmid            = {22031728},
+  pubmodel        = {Print-Electronic},
+  pubstatus       = {ppublish},
+  revised         = {2019-05-08},
+}
+
+@Article{Ster09,
+  author          = {Sterne, Jonathan A C and White, Ian R and Carlin, John B and Spratt, Michael and Royston, Patrick and Kenward, Michael G and Wood, Angela M and Carpenter, James R},
+  title           = {Multiple imputation for missing data in epidemiological and clinical research: potential and pitfalls.},
+  journal         = {BMJ (Clinical research ed.)},
+  year            = {2009},
+  volume          = {338},
+  month           = jun,
+  pages           = {b2393},
+  issn            = {1756-1833},
+  doi             = {10.1136/bmj.b2393},
+  citation-subset = {AIM, IM},
+  completed       = {2009-07-20},
+  country         = {England},
+  issn-linking    = {0959-8138},
+  keywords        = {Bias; Biomedical Research, standards, statistics & numerical data; Data Collection, standards, statistics & numerical data; Random Allocation; Research Design},
+  nlm-id          = {8900488},
+  owner           = {NLM},
+  pii             = {bmj.b2393},
+  pmc             = {PMC2714692},
+  pmid            = {19564179},
+  pubmodel        = {Electronic},
+  pubstatus       = {epublish},
+  revised         = {2018-11-13},
+}
+
+@Article{Maho20,
+  author          = {Mahomed, Nasreen and van Ginneken, Bram and Philipsen, Rick H H M and Melendez, Jaime and Moore, David P and Moodley, Halvani and Sewchuran, Tanusha and Mathew, Denny and Madhi, Shabir A},
+  title           = {Computer-aided diagnosis for World Health Organization-defined chest radiograph primary-endpoint pneumonia in children},
+  journal         = PEDRAD,
+  year            = {2020},
+  date            = {2020-01-13},
+  month           = jan,
+  issn            = {1432-1998},
+  doi             = {10.1007/s00247-019-04593-0},
+  url             = {https://link.springer.com/article/10.1007%2Fs00247-019-04593-0#citeas},
+  __markedentry   = {[Meyke:6]},
+  abstract        = {The chest radiograph is the most common imaging modality to assess childhood pneumonia. It has been used in epidemiological and vaccine efficacy/effectiveness studies on childhood pneumonia. To develop computer-aided diagnosis (CAD4Kids) for chest radiography in children and to evaluate its accuracy in identifying World Health Organization (WHO)-defined chest radiograph primary-endpoint pneumonia compared to a consensus interpretation. Chest radiographs were independently evaluated by three radiologists based on WHO criteria. Automatic lung field segmentation was followed by manual inspection and correction, training, feature extraction and classification. Radiographs were filtered with Gaussian derivatives on multiple scales, extracting texture features to classify each pixel in the lung region. To obtain an image score, the 95  percentile score of the pixels was used. Training and testing were done in 10-fold cross validation. The radiologist majority consensus reading of 858 interpretable chest radiographs included 333 (39%) categorised as primary-endpoint pneumonia, 208 (24%) as other infiltrate only and 317 (37%) as no primary-endpoint pneumonia or other infiltrate. Compared to the reference radiologist consensus reading, CAD4Kids had an area under the receiver operator characteristic (ROC) curve of 0.850 (95% confidence interval [CI] 0.823-0.876), with a sensitivity of 76% and specificity of 80% for identifying primary-endpoint pneumonia on chest radiograph. Furthermore, the ROC curve was 0.810 (95% CI 0.772-0.846) for CAD4Kids identifying primary-endpoint pneumonia compared to other infiltrate only. Further development of the CAD4Kids software and validation in multicentre studies are important for future research on computer-aided diagnosis and artificial intelligence in paediatric radiology.},
+  citation-subset = {IM},
+  country         = {Germany},
+  file            = {Maho20.pdf:pdf\\Maho20.pdf:PDF},
+  issn-linking    = {0301-0449},
+  keywords        = {Accuracy; Children; Computer-aided diagnosis; Pneumonia; Primary-endpoint; Radiography; World Health Organization},
+  nlm-id          = {0365332},
+  optnote         = {DIAG, RADIOLOGY, INPRESS},
+  owner           = {NLM},
+  pii             = {10.1007/s00247-019-04593-0},
+  pmid            = {31930429},
+  pubmodel        = {Print-Electronic},
+  pubstatus       = {aheadofprint},
+  revised         = {2020-01-13},
 }
 
 @Comment{jabref-meta: databaseType:biblatex;}
