@@ -3,7 +3,6 @@ date: 2022-11-15
 picture: news/aifh-symposium-1.jpg
 groups: ai-for-health
 description: On November 2, Radboudumc AI for health organized a symposium on the impact of AI on healthcare.
-status: draft
 
 On November 2, Radboudumc AI for health organized a symposium on the impact of AI on healthcare.
 The symposium was divided into three talk sessions focused on:
